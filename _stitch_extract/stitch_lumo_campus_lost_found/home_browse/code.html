@@ -1,0 +1,756 @@
+<!DOCTYPE html><html class="h-full bg-surface" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><title>Lumo - Lost &amp; Found</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface": "#fff8f1", "surface-container-low": "#fef2de", "tertiary": "#006b5a", "primary": "#835500", "outline-variant": "#d6c4af", "outline": "#847563", "on-surface-variant": "#514535", "on-primary": "#ffffff", "secondary": "#595d73", "primary-fixed": "#ffddb4", "on-surface": "#201b0f", "surface-container-highest": "#ece1cd", "secondary-fixed": "#dee1fc", "on-secondary-fixed-variant": "#42465b", "background": "#fff8f1", "tertiary-fixed": "#76f8da", "error-container": "#ffdad6", "inverse-surface": "#363022", "on-secondary-container": "#60637a", "secondary-fixed-dim": "#c2c5df", "tertiary-fixed-dim": "#56dcbf", "surface-variant": "#ece1cd", "on-secondary-fixed": "#161a2e", "inverse-on-surface": "#fbefdb", "surface-bright": "#fff8f1", "surface-container": "#f8edd8", "surface-tint": "#835500", "on-background": "#201b0f", "on-error": "#ffffff", "surface-container-high": "#f2e7d3", "inverse-primary": "#ffb955", "on-tertiary-fixed": "#00201a", "primary-fixed-dim": "#ffb955", "on-primary-fixed": "#291800", "on-tertiary-fixed-variant": "#005143", "secondary-container": "#dee1fc", "surface-dim": "#e4d9c5", "on-primary-container": "#704800", "on-secondary": "#ffffff", "on-tertiary-container": "#005b4c", "on-tertiary": "#ffffff", "error": "#ba1a1a", "tertiary-container": "#52d8bb", "surface-container-lowest": "#ffffff", "on-primary-fixed-variant": "#633f00", "primary-container": "#ffb547", "on-error-container": "#93000a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter": "1.5rem", "margin": "2rem", "space-md": "1rem", "margin-mobile": "1rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "gutter-mobile": "1rem" }, "fontFamily": { "headline-md": ["Epilogue"], "display-lg-mobile": ["Epilogue"], "label-sm": ["Inter"], "body-md": ["Inter"], "label-md": ["Inter"], "headline-sm": ["Epilogue"], "display-lg": ["Epilogue"], "headline-lg-mobile": ["Epilogue"], "title-md": ["Epilogue"], "body-lg": ["Inter"], "headline-lg": ["Epilogue"], "body-sm": ["Inter"], "label-lg": ["Inter"] }, "fontSize": { "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "display-lg-mobile": ["36px", { "lineHeight": "44px", "fontWeight": "700" }], "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "500" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "display-lg": ["48px", { "lineHeight": "56px", "fontWeight": "700" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "fontWeight": "600" }], "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }] } } } };</script><style>@layer base { html, body { width: 100%; margin: 0; padding: 0; } body { overscroll-behavior: none; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style></head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-full"><header class="fixed top-0 w-full z-50 pt-safe bg-[#14182B]/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.12)]"><div class="h-16 px-gutter-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-[#FFFAF1] tracking-tight leading-none">Harsha</span><span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded-full bg-primary-container/20 text-primary-fixed-dim leading-none">Campus</span></div><span class="font-label-sm text-label-sm text-[#FFFAF1]/70 leading-none pt-0.5">Home</span></div></div><div class="flex items-center gap-space-xs ml-auto"><button aria-label="Campus Security Dispatch" class="min-h-[44px] min-w-[44px] flex items-center justify-center text-[#FFFAF1]/80 hover:text-primary-container transition-colors"><span class="material-symbols-outlined text-[22px]">local_police</span></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full relative">
+<!-- Ambient Atmospheric Backdrop Accent (Constrained) -->
+<div class="relative w-full px-gutter-mobile pt-space-md pb-space-lg overflow-hidden">
+<!-- Radiant Lantern Glow Halo -->
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 w-80 h-80 rounded-full bg-primary-container/20 blur-3xl pointer-events-none -z-10"></div>
+<div class="absolute top-24 left-1/3 w-48 h-48 rounded-full bg-tertiary-fixed/30 blur-2xl pointer-events-none -z-10"></div>
+<!-- Hero Header Text -->
+<div class="text-center max-w-lg mx-auto mb-space-md">
+<div class="inline-flex items-center gap-space-xs px-2.5 py-1 rounded-full bg-surface-container mb-space-xs shadow-sm">
+<span class="material-symbols-outlined text-primary text-[16px]" style="font-variation-settings: &quot;FILL&quot; 1;">local_fire_department</span>
+<span class="font-label-sm text-label-sm text-on-surface tracking-wide">Campus Community&nbsp;<br></span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight leading-tight">
+        Lost something?<br>
+<span class="text-primary font-bold">Let's light the way back.</span>
+</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs leading-relaxed max-w-sm mx-auto">
+        Search campus items, report lost gear, or safely claim your belongings in minutes.
+      </p>
+</div>
+<!-- Search Engine Card with Warm Halo -->
+<div class="relative w-full max-w-xl mx-auto mb-space-md">
+<!-- Glow Underlay -->
+<div class="absolute -inset-1 rounded-2xl bg-gradient-to-r from-primary-container/40 via-primary-fixed/50 to-primary-container/30 blur-md pointer-events-none"></div>
+<!-- Search Input Container -->
+<div class="relative bg-surface-container-lowest rounded-2xl shadow-md p-space-sm space-y-space-xs">
+<div class="flex items-center gap-space-sm px-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">search</span>
+<input class="w-full bg-transparent text-on-surface font-body-md text-body-md placeholder-outline focus:outline-none" id="lumo-search-input" placeholder="Search keywords: 'calculator', 'keys', 'blue'..." type="text">
+<button aria-label="Clear search" class="hidden text-outline hover:text-on-surface p-1" id="lumo-clear-search">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<div class="flex items-center gap-space-xs pt-space-xs">
+<div class="relative flex-1">
+<select class="w-full appearance-none bg-surface-container-low text-on-surface font-label-md text-label-md py-2 pl-3 pr-8 rounded-lg focus:outline-none" id="hero-category-select">
+<option value="all">All Categories</option>
+<option value="electronics">Electronics</option>
+<option value="id-cards">ID &amp; Cards</option>
+<option value="keys">Keys &amp; FOBs</option>
+<option value="bags">Bags &amp; Pouches</option>
+<option value="wallets">Wallets</option>
+<option value="clothing">Clothing</option>
+<option value="accessories">Accessories</option>
+</select>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none">arrow_drop_down</span>
+</div>
+<button class="bg-primary-container hover:bg-primary text-[#14182B] hover:text-on-primary font-label-lg text-label-lg px-4 py-2 rounded-lg flex items-center justify-center gap-1 shadow-sm transition-all duration-200 active:scale-95" id="hero-search-btn">
+<span>Find</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Dual Action Direct Paths -->
+<div class="grid grid-cols-2 gap-space-sm max-w-xl mx-auto mb-space-md">
+<!-- Lost Button (Coral) -->
+<a class="flex items-center justify-center gap-space-xs py-3 px-space-sm rounded-xl bg-[#FF6B5E] hover:bg-[#e8584c] text-white shadow-sm transition-all duration-150 active:scale-98 group" href="#report?type=lost">
+<span class="material-symbols-outlined text-[20px] transition-transform group-hover:-translate-y-0.5">sentiment_dissatisfied</span>
+<span class="font-label-lg text-label-lg font-semibold tracking-wide text-center">I Lost Something</span>
+</a>
+<!-- Found Button (Mint) -->
+<a class="flex items-center justify-center gap-space-xs py-3 px-space-sm rounded-xl bg-[#1FB59A] hover:bg-[#189b84] text-white shadow-sm transition-all duration-150 active:scale-98 group" href="#report?type=found">
+<span class="material-symbols-outlined text-[20px] transition-transform group-hover:rotate-12">volunteer_activism</span>
+<span class="font-label-lg text-label-lg font-semibold tracking-wide text-center">I Found Something</span>
+</a>
+</div>
+<!-- Quick Category Rail (Scrollable) -->
+<div class="w-full overflow-x-auto pb-1 -mx-gutter-mobile px-gutter-mobile">
+<div class="flex items-center gap-space-xs min-w-max" id="quick-category-chips">
+<button class="cat-chip active px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-[#14182B] text-white shadow-xs" data-cat="all">
+          All
+        </button>
+<button class="cat-chip px-3 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface hover:bg-surface-container shadow-xs" data-cat="electronics">
+          🎧 Electronics
+        </button>
+<button class="cat-chip px-3 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface hover:bg-surface-container shadow-xs" data-cat="id-cards">
+          🪪 ID &amp; Cards
+        </button>
+<button class="cat-chip px-3 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface hover:bg-surface-container shadow-xs" data-cat="keys">
+          🔑 Keys
+        </button>
+<button class="cat-chip px-3 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface hover:bg-surface-container shadow-xs" data-cat="bags">
+          🎒 Bags
+        </button>
+<button class="cat-chip px-3 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface hover:bg-surface-container shadow-xs" data-cat="wallets">
+          👛 Wallets
+        </button>
+<button class="cat-chip px-3 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface hover:bg-surface-container shadow-xs" data-cat="clothing">
+          🧥 Clothing
+        </button>
+<button class="cat-chip px-3 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface hover:bg-surface-container shadow-xs" data-cat="accessories">
+          🕶️ Accessories
+        </button>
+</div>
+</div>
+</div>
+<!-- Campus Recovery Stats Strip -->
+<section class="w-full px-gutter-mobile mb-space-lg">
+
+</section>
+<!-- Live Match Broadcast Banner (Lantern Ambient Flare) -->
+<section class="w-full px-gutter-mobile mb-space-lg">
+
+</section>
+<!-- Browse & Filtering Section -->
+<section class="w-full px-gutter-mobile mb-space-xl">
+<!-- Header with Segmented Filter -->
+<div class="flex flex-col gap-space-sm mb-space-md">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Browse Campus Items</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Showing <span class="font-semibold text-on-surface" id="item-count-label">3</span> active reports</p>
+</div>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high shadow-xs" id="open-filter-drawer">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span>Filters</span>
+<span class="hidden w-2 h-2 rounded-full bg-primary" id="active-filter-badge"></span>
+</button>
+</div>
+<!-- Segmented Status Switcher -->
+<div class="bg-surface-container rounded-xl p-1 grid grid-cols-3 gap-1">
+<button class="status-tab active py-2 rounded-lg font-label-md text-label-md text-center bg-[#14182B] text-white transition-all shadow-xs" data-type="all">
+          All Items
+        </button>
+<button class="status-tab py-2 rounded-lg font-label-md text-label-md text-center bg-transparent text-on-surface-variant hover:text-on-surface transition-all flex items-center justify-center gap-1" data-type="lost">
+<span class="w-2 h-2 rounded-full bg-[#FF6B5E]"></span>
+<span>Lost Only</span>
+</button>
+<button class="status-tab py-2 rounded-lg font-label-md text-label-md text-center bg-transparent text-on-surface-variant hover:text-on-surface transition-all flex items-center justify-center gap-1" data-type="found">
+<span class="w-2 h-2 rounded-full bg-[#1FB59A]"></span>
+<span>Found Only</span>
+</button>
+</div>
+<!-- Active Location & Date Pill Rails -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 -mx-gutter-mobile px-gutter-mobile">
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Hubs:</span>
+</div>
+<button class="loc-chip active px-2.5 py-1 rounded-lg bg-[#14182B] text-white font-label-sm text-label-sm shrink-0" data-loc="all">
+          Everywhere
+        </button>
+<button class="loc-chip px-2.5 py-1 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm shrink-0" data-loc="Main Library">
+          Main Library
+        </button>
+<button class="loc-chip px-2.5 py-1 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm shrink-0" data-loc="Cafeteria">
+          Cafeteria
+        </button>
+<button class="loc-chip px-2.5 py-1 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm shrink-0" data-loc="Block A">HIMS&nbsp; BLOCK</button>
+<button class="loc-chip px-2.5 py-1 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm shrink-0" data-loc="Computer Lab">
+          Computer Lab
+        </button>
+<button class="loc-chip px-2.5 py-1 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm shrink-0" data-loc="Sports Ground">
+          Sports Ground
+        </button>
+</div>
+</div>
+<!-- Items Grid (8+ items dynamic cards) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md" id="lumo-items-grid">
+<!-- Item 1: Found Earbuds -->
+<article class="lumo-item-card bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col" data-category="electronics" data-id="earbuds" data-loc="Main Library" data-type="found">
+<div class="relative w-full aspect-[4/3] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-300 hover:scale-105" data-alt="A matte black wireless earbud case resting on a polished oak library desk with books softly blurred in warm golden ambient library light, collegiate cinematic photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-2FGnySI-4PzISTqa50DyptFL6Rp5gN_4DaE2fLmyUei-tNmz0jtqq64uh_MUAnzlLkAxjaKIEYI0IOqeuu9ln1AQ3K24f66C4j8L4WFGJlyVkuILIWfg7hL2BIs56-x7ELH1ZysFZcNxHgP9o_xgsBoca8KFMxYUA90CBiqAHRqvi0DX63bfEE2t5dj2pWut4xciG9gTS_NPZrZrDaMlkrxZIcnfpyoWa_3-eMok">
+<div class="absolute top-3 left-3">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#DDF6F0] text-[#1FB59A] font-label-sm text-label-sm font-semibold tracking-wider uppercase shadow-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-[#1FB59A]"></span>
+              Found
+            </span>
+</div>
+<div class="absolute top-3 right-3">
+<span class="px-2 py-0.5 rounded-md bg-[#14182B]/80 backdrop-blur-sm text-white font-label-sm text-label-sm">
+              Electronics
+            </span>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold line-clamp-1">Black wireless earbuds</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1">
+              found at the 2nd floor at HIMS block<br>main library HIMS block</p>
+</div>
+<div class="mt-space-md pt-space-xs flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">pin_drop</span>
+                Main Library
+              </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+                2h ago
+              </span>
+</div>
+<div class="flex items-center gap-space-xs mt-1">
+<button class="flex-1 py-2 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold text-center transition-colors" onclick="lumoOpenItemModal('earbuds')">
+                View Details
+              </button>
+<button class="py-2 px-3 rounded-xl bg-primary-container hover:bg-primary text-[#14182B] hover:text-on-primary font-label-md text-label-md font-semibold transition-all" onclick="lumoOpenClaimSheet('earbuds', 'Black wireless earbuds')">
+                Claim
+              </button>
+</div>
+</div>
+</div>
+</article>
+<!-- Item 2: Lost Water Bottle -->
+<article class="lumo-item-card bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col" data-category="accessories" data-id="bottle" data-loc="Cafeteria" data-type="lost">
+<div class="relative w-full aspect-[4/3] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-300 hover:scale-105" data-alt="A navy blue stainless steel hydro insulated water flask with campus club stickers sitting on a clean cafeteria cafeteria tabletop, vibrant morning university lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDB58W4hqtVVAPwPUbsqC4xuXhWrVSCiXi1WGzYIDSzf5_7jiTnVxdqRw7BkmM-LFfU4hng0k0kKEVOYCyVvZLW04E3zxTZN1Pdm9-XkxFb8fVqoeKctXQotvZtmTWtDGFzswj8sN2ZQ8hpgSKwrlaeJAbr9Tr5kTGlxyKkNb7ss3XUYtVpWIn-ZLvAHRnkvFrhjFD-4mXFiWQGXtAK1K4FJzK2yOODnTxJ6PDjnusd">
+<div class="absolute top-3 left-3">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#FFE8E5] text-[#FF6B5E] font-label-sm text-label-sm font-semibold tracking-wider uppercase shadow-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-[#FF6B5E]"></span>
+              Lost
+            </span>
+</div>
+<div class="absolute top-3 right-3">
+<span class="px-2 py-0.5 rounded-md bg-[#14182B]/80 backdrop-blur-sm text-white font-label-sm text-label-sm">
+              Accessories
+            </span>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold line-clamp-1">Blue steel water bottle</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1">
+              750ml thermal bottle with outdoor club sticker and small dent near bottom ridge.
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">pin_drop</span>
+                Cafeteria
+              </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+                Yesterday
+              </span>
+</div>
+<div class="flex items-center gap-space-xs mt-1">
+<button class="w-full py-2 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold text-center transition-colors" onclick="lumoOpenItemModal('bottle')">
+                View Details
+              </button>
+</div>
+</div>
+</div>
+</article>
+<!-- Item 3: Found Student ID -->
+<article class="lumo-item-card bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col" data-category="id-cards" data-id="studentid" data-loc="Block A" data-type="found">
+<div class="relative w-full aspect-[4/3] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-300 hover:scale-105" data-alt="A campus student identification swipe card enclosed in a translucent lanyard badge holder placed neatly on a modern lecture hall desk in soft focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTvMHEJbKJGkVv7f4EwAUgMSpG4sNCSi1wHZsnOmC86eq3CR6i_5CKgzyNqGhsl7qHOZArWrbFUvszXSTNbVHtN6WmL62yr_j9i97PbKGyLnB3dYmyD5Y-6udjIi-0w1k83EYUe59ElFk6rx95DbT0-T480LQfEQjJ6AC54ZxnuO74wqJoDhnqX1uSLI8GUzEE2YIhBAOlcAPQ61Lff3tJz3voXgGDVGfvvnLT1XXm">
+<div class="absolute top-3 left-3">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#DDF6F0] text-[#1FB59A] font-label-sm text-label-sm font-semibold tracking-wider uppercase shadow-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-[#1FB59A]"></span>
+              Found
+            </span>
+</div>
+<div class="absolute top-3 right-3">
+<span class="px-2 py-0.5 rounded-md bg-[#14182B]/80 backdrop-blur-sm text-white font-label-sm text-label-sm">
+              ID &amp; Cards
+            </span>
+</div>
+</div>
+<div class="p-space-md flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold line-clamp-1">Student ID card (Eng Dept)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1">
+              Handed in to Security Desk 104. First name 'shetty', Faculty of computer science&nbsp; Engineering.
+            </p>
+</div>
+<div class="mt-space-md pt-space-xs flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">pin_drop</span>
+                Block A Hallway
+              </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+                Yesterday
+              </span>
+</div>
+<div class="flex items-center gap-space-xs mt-1">
+<button class="flex-1 py-2 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold text-center transition-colors" onclick="lumoOpenItemModal('studentid')">
+                View Details
+              </button>
+<button class="py-2 px-3 rounded-xl bg-primary-container hover:bg-primary text-[#14182B] hover:text-on-primary font-label-md text-label-md font-semibold transition-all" onclick="lumoOpenClaimSheet('studentid', 'Student ID Card')">
+                Claim
+              </button>
+</div>
+</div>
+</div>
+</article>
+<!-- Item 4: Lost Calculator -->
+
+<!-- Item 5: Found Grey Hoodie -->
+
+<!-- Item 6: Lost Keys -->
+
+<!-- Item 7: Found Wallet -->
+
+<!-- Item 8: Lost Backpack -->
+
+</div>
+<!-- Empty Search State Placeholder -->
+<div class="hidden flex-col items-center justify-center text-center p-space-xl bg-surface-container-low rounded-2xl" id="lumo-empty-state">
+<div class="w-16 h-16 rounded-full bg-primary-container/30 flex items-center justify-center text-primary mb-space-sm">
+<span class="material-symbols-outlined text-[32px]">manage_search</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">No campus matches found</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mt-1 mb-space-md">
+        Try broadening keywords, changing location filters, or post a new lost item beacon.
+      </p>
+<a class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#FF6B5E] text-white font-label-lg text-label-lg shadow-sm" href="#report?type=lost">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+        Post a Lost Item Report
+      </a>
+</div>
+</section>
+<!-- How It Works (3 Core Lantern Steps) -->
+
+<!-- Trust & Campus Security Guarantee Banner -->
+
+<!-- Interactive Item Details Modal Backdrop & Card -->
+<div class="fixed inset-0 z-50 hidden bg-[#14182B]/60 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-space-md transition-opacity" id="lumo-details-modal">
+<div class="bg-surface-container-lowest w-full max-w-lg rounded-t-3xl sm:rounded-2xl overflow-hidden shadow-2xl max-h-[90vh] flex flex-col animate-in fade-in slide-in-from-bottom duration-200">
+<!-- Modal Header Bar -->
+<div class="p-space-md pb-space-sm flex items-center justify-between bg-surface-container-low">
+<div class="flex items-center gap-space-xs">
+<span class="px-2.5 py-0.5 rounded-full font-label-sm text-label-sm uppercase font-semibold" id="modal-badge">Found</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono" id="modal-ref-id">REF: LUM-2026-0142</span>
+</div>
+<button aria-label="Close dialog" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors" onclick="lumoCloseItemModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Scrollable Modal Body -->
+<div class="p-space-md overflow-y-auto space-y-space-md">
+<!-- Main Media Preview -->
+<div class="relative w-full aspect-video rounded-xl overflow-hidden bg-surface-container shadow-xs">
+<img class="w-full h-full object-cover" data-alt="Close-up detail photograph of found campus student item placed securely on cataloging tray under soft studio lights" id="modal-image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARkLqvDkJwXM5ZIIoMMMRYseTmVIedXiPoMPQu8rFbVzvWxy_p9TbXKiMDY-OdvRg0mDyKQV7NmgtskxIiKDS_rAhZaFMATiypw76zyMaU8iDGtrgIPnkeR7GGSCker2IDH9rQHiec7ATwXA5Z-VfczfexmofKe7jYKYuuf5LFkUQNqe8fzSwADhhxx4ognjKjvE6WxD0fqEcTwJz23pMEWwvwXQJnheHMxXvouk5c">
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold" id="modal-title">Item Title</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-relaxed" id="modal-desc">
+            Detailed item description will appear here based on the selected card.
+          </p>
+</div>
+<!-- Verification Snapshot -->
+<div class="bg-surface-container-low rounded-xl p-space-sm space-y-2">
+<div class="flex items-center justify-between text-on-surface font-body-sm text-body-sm">
+<span class="text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span> Discovered at
+            </span>
+<span class="font-semibold text-right" id="modal-location">Main Library</span>
+</div>
+<div class="flex items-center justify-between text-on-surface font-body-sm text-body-sm">
+<span class="text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span> Timestamp
+            </span>
+<span class="font-semibold" id="modal-time">Today, 2:15 PM</span>
+</div>
+<div class="flex items-center justify-between text-on-surface font-body-sm text-body-sm">
+<span class="text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">verified_user</span> Status &amp; Custody
+            </span>
+<span class="font-semibold text-tertiary">Student Union Desk 104</span>
+</div>
+</div>
+<!-- Verified Finder Badge -->
+<div class="flex items-center gap-space-sm p-space-sm rounded-xl bg-surface-container">
+<div class="w-9 h-9 rounded-full bg-primary-container text-[#14182B] flex items-center justify-center shrink-0 font-bold text-xs">
+            JD
+          </div>
+<div class="min-w-0 flex-1">
+<p class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-1">
+              Verified Campus Reporter
+              <span class="material-symbols-outlined text-tertiary text-[16px]">check_circle</span>
+</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Undergraduate • Faculty of Science</p>
+</div>
+</div>
+</div>
+<!-- Modal Action Bottom Bar -->
+<div class="p-space-md bg-surface-container-low flex items-center gap-space-sm">
+<button class="flex-1 py-2.5 rounded-xl bg-surface-container text-on-surface font-label-lg text-label-lg font-semibold hover:bg-surface-container-high transition-colors" onclick="lumoCloseItemModal()">
+          Back
+        </button>
+<button class="flex-1 py-2.5 rounded-xl bg-primary-container hover:bg-primary text-[#14182B] hover:text-on-primary font-label-lg text-label-lg font-semibold transition-all shadow-sm" id="modal-claim-btn">
+          This is Mine • Claim
+        </button>
+</div>
+</div>
+</div>
+<!-- Interactive Claim Ownership Bottom Sheet -->
+<div class="fixed inset-0 z-50 hidden bg-[#14182B]/60 backdrop-blur-sm flex items-end justify-center p-0 transition-opacity" id="lumo-claim-sheet">
+<div class="bg-surface-container-lowest w-full max-w-lg rounded-t-3xl overflow-hidden shadow-2xl max-h-[92vh] flex flex-col">
+<!-- Sheet Header Handle -->
+<div class="w-full flex flex-col items-center pt-3 pb-2 bg-surface-container-low cursor-grab">
+<div class="w-12 h-1.5 rounded-full bg-outline-variant"></div>
+<div class="w-full px-space-md pt-2 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">shield_person</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Claim Belonging</span>
+</div>
+<button aria-label="Close claim sheet" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface" onclick="lumoCloseClaimSheet()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<!-- Sheet Form Content -->
+<form class="p-space-md overflow-y-auto space-y-space-md" id="lumo-claim-form" onsubmit="lumoSubmitClaim(event)">
+<!-- Reference Card -->
+<div class="bg-surface-container rounded-xl p-space-sm flex items-center justify-between">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Claiming Item</p>
+<p class="font-title-md text-title-md text-on-surface font-semibold" id="claim-target-title">Black wireless earbuds</p>
+</div>
+<span class="px-2 py-1 rounded bg-[#14182B] text-white font-mono text-label-sm font-semibold">
+            REF #2026-0142
+          </span>
+</div>
+<!-- Verification Question Field -->
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface font-semibold">
+            Finder's Verification Question:
+          </label>
+<div class="p-3 bg-surface-container-low rounded-xl text-on-surface-variant font-body-sm text-body-sm italic">
+            "What specific initials or mark are inscribed on the underside or case?"
+          </div>
+<input class="w-full px-3.5 py-2.5 rounded-xl bg-surface-container-lowest text-on-surface font-body-md text-body-md shadow-xs focus:outline-none focus:ring-2 focus:ring-primary-container" placeholder="Type your verification answer here..." required="" type="text">
+</div>
+<!-- Ownership Evidence Details -->
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface font-semibold">
+            Distinctive Features / Proof Details
+          </label>
+<textarea class="w-full px-3.5 py-2.5 rounded-xl bg-surface-container-lowest text-on-surface font-body-md text-body-md shadow-xs focus:outline-none focus:ring-2 focus:ring-primary-container" placeholder="Describe serial number, scratches, stickers, wallpaper, or unique contents that prove ownership..." required="" rows="3"></textarea>
+</div>
+<!-- Honor Code Checkbox -->
+<label class="flex items-start gap-space-xs cursor-pointer select-none">
+<input class="mt-1 w-4 h-4 rounded text-primary focus:ring-primary accent-[#14182B]" required="" type="checkbox">
+<span class="font-body-sm text-body-sm text-on-surface-variant leading-snug">
+            I certify under the Campus Honor Code that this item belongs to me. Submitting false claims is subject to university conduct review.
+          </span>
+</label>
+<!-- Submit Button -->
+<div class="pt-space-xs pb-safe">
+<button class="w-full py-3 rounded-xl bg-primary-container hover:bg-primary text-[#14182B] hover:text-on-primary font-label-lg text-label-lg font-semibold transition-all shadow-sm" type="submit">
+            Submit Claim to Campus Dispatch
+          </button>
+</div>
+</form>
+</div>
+</div>
+</div>
+<script>
+  // Simple state management for filtering
+  const lumoState = {
+    search: '',
+    category: 'all',
+    type: 'all', // 'all', 'lost', 'found'
+    location: 'all'
+  };
+
+  const itemData = {
+    earbuds: {
+      title: "Black wireless earbuds",
+      type: "found",
+      category: "electronics",
+      location: "Main Library 2nd Floor",
+      time: "2 hours ago",
+      desc: "Discovered resting on desk 4B in the quiet reading floor. Matte black case with engraved letters. Handed over to security.",
+      ref: "LUM-2026-0142"
+    },
+    bottle: {
+      title: "Blue steel water bottle",
+      type: "lost",
+      category: "accessories",
+      location: "Cafeteria Terrace",
+      time: "Yesterday, 1:30 PM",
+      desc: "Left behind near the south beverage station. 750ml stainless steel hydro flask with outdoor summit sticker.",
+      ref: "LUM-2026-0139"
+    },
+    studentid: {
+      title: "Student ID card (Eng Dept)",
+      type: "found",
+      category: "id-cards",
+      location: "Block A Entrance",
+      time: "Yesterday, 4:00 PM",
+      desc: "Found dropped on walkway between Block A & Cafeteria. Handed in directly to Campus Dispatch 104.",
+      ref: "LUM-2026-0138"
+    },
+    calculator: {
+      title: "Casio scientific calculator",
+      type: "lost",
+      category: "electronics",
+      location: "Auditorium 2",
+      time: "2 days ago",
+      desc: "Left at the end of seat row F after Math 201 lecture. Model fx-991EX with small pencil mark.",
+      ref: "LUM-2026-0135"
+    },
+    hoodie: {
+      title: "Grey zip hoodie (Size L)",
+      type: "found",
+      category: "clothing",
+      location: "Sports Ground West",
+      time: "3 days ago",
+      desc: "Found draped over lower bleachers after campus soccer game. Clean condition, athletic brand.",
+      ref: "LUM-2026-0131"
+    },
+    keys: {
+      title: "Keys with red keychain",
+      type: "lost",
+      category: "keys",
+      location: "Near Campus Bus Stop",
+      time: "3 days ago",
+      desc: "Set of three apartment keys on red climbing cord lanyard with micro led flashlight.",
+      ref: "LUM-2026-0129"
+    },
+    wallet: {
+      title: "Brown leather wallet",
+      type: "found",
+      category: "Computer Lab B",
+      location: "Computer Lab B",
+      time: "4 days ago",
+      desc: "Folded leather wallet found near desktop terminal 12. Stored inside Security safe locker.",
+      ref: "LUM-2026-0122"
+    },
+    backpack: {
+      title: "Black backpack with laptop sleeve",
+      type: "lost",
+      category: "bags",
+      location: "Block B Foyer",
+      time: "5 days ago",
+      desc: "Waterproof commuter backpack left adjacent to the vending machines. Contains architecture sketches.",
+      ref: "LUM-2026-0118"
+    }
+  };
+
+  function updateItemsFilter() {
+    const cards = document.querySelectorAll('.lumo-item-card');
+    let visibleCount = 0;
+
+    cards.forEach(card => {
+      const type = card.getAttribute('data-type');
+      const cat = card.getAttribute('data-category');
+      const loc = card.getAttribute('data-loc');
+      const text = card.textContent.toLowerCase();
+
+      const matchesSearch = !lumoState.search || text.includes(lumoState.search.toLowerCase());
+      const matchesType = lumoState.type === 'all' || lumoState.type === type;
+      const matchesCat = lumoState.category === 'all' || lumoState.category === cat;
+      const matchesLoc = lumoState.location === 'all' || loc.includes(lumoState.location);
+
+      if (matchesSearch && matchesType && matchesCat && matchesLoc) {
+        card.style.display = 'flex';
+        visibleCount++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+
+    const countLabel = document.getElementById('item-count-label');
+    if (countLabel) countLabel.textContent = visibleCount;
+
+    const emptyState = document.getElementById('lumo-empty-state');
+    if (emptyState) {
+      if (visibleCount === 0) {
+        emptyState.classList.remove('hidden');
+        emptyState.classList.add('flex');
+      } else {
+        emptyState.classList.add('hidden');
+        emptyState.classList.remove('flex');
+      }
+    }
+  }
+
+  // Hook Search input
+  const searchInput = document.getElementById('lumo-search-input');
+  const clearSearchBtn = document.getElementById('lumo-clear-search');
+  if (searchInput) {
+    searchInput.addEventListener('input', (e) => {
+      lumoState.search = e.target.value.trim();
+      if (lumoState.search) {
+        clearSearchBtn.classList.remove('hidden');
+      } else {
+        clearSearchBtn.classList.add('hidden');
+      }
+      updateItemsFilter();
+    });
+  }
+
+  if (clearSearchBtn) {
+    clearSearchBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      lumoState.search = '';
+      clearSearchBtn.classList.add('hidden');
+      updateItemsFilter();
+    });
+  }
+
+  // Hook Hero Category Select & Search Button
+  const heroCatSelect = document.getElementById('hero-category-select');
+  if (heroCatSelect) {
+    heroCatSelect.addEventListener('change', (e) => {
+      lumoState.category = e.target.value;
+      // Sync quick chips
+      document.querySelectorAll('.cat-chip').forEach(btn => {
+        if (btn.getAttribute('data-cat') === e.target.value) {
+          btn.classList.add('active', 'bg-[#14182B]', 'text-white');
+          btn.classList.remove('bg-surface-container-lowest', 'text-on-surface');
+        } else {
+          btn.classList.remove('active', 'bg-[#14182B]', 'text-white');
+          btn.classList.add('bg-surface-container-lowest', 'text-on-surface');
+        }
+      });
+      updateItemsFilter();
+    });
+  }
+
+  const heroSearchBtn = document.getElementById('hero-search-btn');
+  if (heroSearchBtn) {
+    heroSearchBtn.addEventListener('click', () => {
+      updateItemsFilter();
+      document.getElementById('lumo-items-grid').scrollIntoView({ behavior: 'smooth' });
+    });
+  }
+
+  // Quick Category Chips
+  document.querySelectorAll('.cat-chip').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.cat-chip').forEach(b => {
+        b.classList.remove('active', 'bg-[#14182B]', 'text-white');
+        b.classList.add('bg-surface-container-lowest', 'text-on-surface');
+      });
+      btn.classList.add('active', 'bg-[#14182B]', 'text-white');
+      btn.classList.remove('bg-surface-container-lowest', 'text-on-surface');
+      const cat = btn.getAttribute('data-cat');
+      lumoState.category = cat;
+      if (heroCatSelect) heroCatSelect.value = cat;
+      updateItemsFilter();
+    });
+  });
+
+  // Status Tabs (All, Lost, Found)
+  document.querySelectorAll('.status-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.status-tab').forEach(t => {
+        t.classList.remove('active', 'bg-[#14182B]', 'text-white');
+        t.classList.add('bg-transparent', 'text-on-surface-variant');
+      });
+      tab.classList.add('active', 'bg-[#14182B]', 'text-white');
+      tab.classList.remove('bg-transparent', 'text-on-surface-variant');
+      lumoState.type = tab.getAttribute('data-type');
+      updateItemsFilter();
+    });
+  });
+
+  // Location Chips
+  document.querySelectorAll('.loc-chip').forEach(loc => {
+    loc.addEventListener('click', () => {
+      document.querySelectorAll('.loc-chip').forEach(l => {
+        l.classList.remove('active', 'bg-[#14182B]', 'text-white');
+        l.classList.add('bg-surface-container', 'text-on-surface');
+      });
+      loc.classList.add('active', 'bg-[#14182B]', 'text-white');
+      loc.classList.remove('bg-surface-container', 'text-on-surface');
+      lumoState.location = loc.getAttribute('data-loc');
+      updateItemsFilter();
+    });
+  });
+
+  // Modal Functions
+  window.lumoOpenItemModal = function(id) {
+    const data = itemData[id];
+    if (!data) return;
+
+    document.getElementById('modal-title').textContent = data.title;
+    document.getElementById('modal-desc').textContent = data.desc;
+    document.getElementById('modal-location').textContent = data.location;
+    document.getElementById('modal-time').textContent = data.time;
+    document.getElementById('modal-ref-id').textContent = 'REF: ' + data.ref;
+
+    const badge = document.getElementById('modal-badge');
+    const claimBtn = document.getElementById('modal-claim-btn');
+
+    if (data.type === 'found') {
+      badge.textContent = 'Found';
+      badge.className = 'px-2.5 py-0.5 rounded-full font-label-sm text-label-sm uppercase font-semibold bg-[#DDF6F0] text-[#1FB59A]';
+      claimBtn.textContent = 'This is Mine • Claim';
+      claimBtn.onclick = function() {
+        lumoCloseItemModal();
+        lumoOpenClaimSheet(id, data.title);
+      };
+      claimBtn.style.display = 'block';
+    } else {
+      badge.textContent = 'Lost';
+      badge.className = 'px-2.5 py-0.5 rounded-full font-label-sm text-label-sm uppercase font-semibold bg-[#FFE8E5] text-[#FF6B5E]';
+      claimBtn.textContent = 'I Found This Item';
+      claimBtn.onclick = function() {
+        window.location.hash = '#report?type=found';
+      };
+      claimBtn.style.display = 'block';
+    }
+
+    const modal = document.getElementById('lumo-details-modal');
+    modal.classList.remove('hidden');
+  };
+
+  window.lumoCloseItemModal = function() {
+    const modal = document.getElementById('lumo-details-modal');
+    modal.classList.add('hidden');
+  };
+
+  // Claim Sheet Functions
+  window.lumoOpenClaimSheet = function(id, title) {
+    document.getElementById('claim-target-title').textContent = title;
+    const sheet = document.getElementById('lumo-claim-sheet');
+    sheet.classList.remove('hidden');
+  };
+
+  window.lumoCloseClaimSheet = function() {
+    const sheet = document.getElementById('lumo-claim-sheet');
+    sheet.classList.add('hidden');
+  };
+
+  window.lumoSubmitClaim = function(e) {
+    e.preventDefault();
+    lumoCloseClaimSheet();
+    
+    // Display Toast confirmation using App Shell toast container
+    const toastContainer = document.getElementById('lumo-toast-container');
+    if (toastContainer) {
+      const toast = document.createElement('div');
+      toast.className = 'bg-[#14182B] text-white px-4 py-3 rounded-xl shadow-lg flex items-center gap-2 text-label-md pointer-events-auto border border-primary-container/40 animate-bounce';
+      toast.innerHTML = '<span class="material-symbols-outlined text-primary-container text-[20px]">check_circle</span> <span>Claim registered! Security dispatch ticket #LUM-2026-0142 created.</span>';
+      toastContainer.appendChild(toast);
+
+      setTimeout(() => {
+        toast.remove();
+      }, 4500);
+    }
+  };
+
+  // Close modals on clicking backdrop
+  document.getElementById('lumo-details-modal')?.addEventListener('click', (e) => {
+    if (e.target.id === 'lumo-details-modal') lumoCloseItemModal();
+  });
+  document.getElementById('lumo-claim-sheet')?.addEventListener('click', (e) => {
+    if (e.target.id === 'lumo-claim-sheet') lumoCloseClaimSheet();
+  });
+</script><footer class="mt-space-xl px-gutter-mobile py-space-lg bg-surface-container-low text-on-surface-variant"><div class="space-y-space-md"><div class="flex items-center gap-space-xs text-on-surface"><span class="material-symbols-outlined text-primary text-[20px]">verified_user</span><span class="font-label-lg text-label-lg">Campus Safety &amp; Handover</span></div><div class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><p class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px]">call</span> Dispatch: (555) 019-2834 • 24/7 Desk</p><p class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px]">pin_drop</span> Central Handover Hub: Student Union 104</p></div><div class="flex flex-wrap items-center gap-x-space-md gap-y-space-xs font-label-md text-label-md pt-space-xs text-primary"><a class="hover:underline" href="#faq">Safe Guidelines</a><a class="hover:underline" href="#faq">Item Claim FAQ</a><a class="hover:underline" href="#privacy">Privacy Notice</a></div><p class="font-label-sm text-label-sm text-outline pt-space-xs">© Harsha Campus Community Recovery. Light the way back.</p></div></footer></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-[#14182B]/95 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.15)]" data-active-classes="text-primary-container font-semibold"><div class="flex justify-around items-center h-16 px-gutter-mobile"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] w-20 transition-colors text-primary-container font-semibold" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">explore</span><span class="font-label-sm text-label-sm tracking-wide">Home</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] w-20 text-[#FFFAF1]/70 transition-colors" data-path="report" href="#"><span class="material-symbols-outlined text-[24px]">add_circle</span><span class="font-label-sm text-label-sm tracking-wide">Report</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] w-20 text-[#FFFAF1]/70 transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[24px]">space_dashboard</span><span class="font-label-sm text-label-sm tracking-wide">Dashboard</span></a></div></nav><div aria-live="polite" class="fixed top-20 right-4 left-4 z-50 pointer-events-none flex flex-col items-center gap-2" id="lumo-toast-container"></div><div aria-modal="true" class="fixed inset-0 z-50 hidden" id="lumo-modal-root" role="dialog"></div>
+
+
+
+</body></html>
